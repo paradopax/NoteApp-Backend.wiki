@@ -10,14 +10,16 @@ Vogliamo sviluppare un’applicazione per facilitare la gestione di note. Il tut
 * NoteApp - Frontend: https://github.com/S0n0i0/NoteApp-Frontend
 * Product backlog: https://docs.google.com/spreadsheets/d/1q2ASWvWuchAxowETyjV3uakxq1PAAJszVGgoj23Tx-0/edit?usp=sharing
 * Sprint backlog e burndown chart: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
-* Test cases: 
+* Test cases: https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing
 * Apiary: https://noteapp2.docs.apiary.io/
-* Heroku:
+* WPS: https://www.noteapp-is2.tk
 ## Generale
 ### Organizzazione repository
 Il progetto è stato diviso in 2 repository:
 * Backend:
-> * 
+> * controllers: contiene i metodi che agiscono sul database
+> * routes: contiene gli endpoint per le varie versioni delle API, dove al suo interno ognuna di esse possiede una cartella
+> * models: contiene i modelli presenti sul database (non tutti diventano collection, ma possono rappresentare anche dei sottomodelli)
 * Frontend: le cartelle principali sono:
 > * src/components: contiene i componenti che sono stati utilizzati nell'applicazione
 > * src/router: contiene il router dell'applicazione
@@ -40,5 +42,18 @@ Un item è considerato "done" quando il suo codice:
 ## Sprint #1
 ### Goal
 In questo sprint vorremmo riuscire a sviluppare la base dell’applicazione e le funzionalità principali (e in caso qualcuna di aggiuntiva tra quelle più veloci), in modo tale da avere un primo prodotto base funzionante.
-Sprint planning
-[Sprint backlog link](https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing)
+### Sprint planning
+[Sprint backlog](https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing)
+### Test cases
+[Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
+Legenda delle stime:
+* 0 = 1h o meno
+* 1 = 2h o meno
+* 2 = mezza giornata
+* 3 = meno di 2 giorni
+* 5 = qualche giorno
+### Sprint review
+
+### Product backlog refinement
+
+### Sprint retrospective
