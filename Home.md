@@ -53,7 +53,7 @@ Legenda delle stime:
 * 3 = meno di 2 giorni
 * 5 = qualche giorno
 ### Sprint review
-E' stato deciso di 
+E' stato deciso di hostare una demo con le funzionalità completate su una VPS per renderle temporaneamente disponibili.
 ### Product backlog refinement
 A causa di stime incorrette non sono state completate totalmente le user story di "Condivisione (visualizzazione)" ed "Esportazione". Di conseguenza, esse vengono spostate allo sprint successivo.
 ### Sprint retrospective
