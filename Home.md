@@ -8,14 +8,16 @@
 Vogliamo sviluppare un’applicazione per facilitare la gestione di note. Il tutto con funzionalità aggiuntive relative alla condivisione di tali note e al miglioramento dell’esperienza di editing.
 ### Link
 * NoteApp - Frontend: https://github.com/S0n0i0/NoteApp-Frontend
-* Product backlog e sprint backlog: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
-* Apiary:
+* Product backlog: https://docs.google.com/spreadsheets/d/1q2ASWvWuchAxowETyjV3uakxq1PAAJszVGgoj23Tx-0/edit?usp=sharing
+* Sprint backlog e burndown chart: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
+* Test cases: 
+* Apiary: https://noteapp2.docs.apiary.io/
 * Heroku:
-## Sezione generale
+## Generale
 ### Organizzazione repository
 Il progetto è stato diviso in 2 repository:
 * Backend:
-> *
+> * 
 * Frontend: le cartelle principali sono:
 > * src/components: contiene i componenti che sono stati utilizzati nell'applicazione
 > * src/router: contiene il router dell'applicazione
@@ -28,10 +30,15 @@ Sono ste pensati 4 tipi di branch:
 * Feature - <name>: branch della feature <name>. Branch di sviluppo di una feature
 In ogni branch possono effettuare commit chiunque faccia parte dello sviluppo di quella parte.
 ### Product backlog
-Vedere Link inserito sopra
+[Product backlog link](https://docs.google.com/spreadsheets/d/1q2ASWvWuchAxowETyjV3uakxq1PAAJszVGgoj23Tx-0/edit?usp=sharing)
 ### Definizione di Done
 Un item è considerato "done" quando il suo codice:
 * É funzionante
 * Testato da almeno un membro del team
 * Documentato o commentato
 * Unito (merge) al branch master
+## Sprint #1
+### Goal
+In questo sprint vorremmo riuscire a sviluppare la base dell’applicazione e le funzionalità principali (e in caso qualcuna di aggiuntiva tra quelle più veloci), in modo tale da avere un primo prodotto base funzionante.
+Sprint planning
+[Sprint backlog link](https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing)
