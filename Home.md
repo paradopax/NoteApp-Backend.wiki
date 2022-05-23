@@ -12,7 +12,7 @@ Vogliamo sviluppare un’applicazione per facilitare la gestione di note. Il tut
 * Sprint backlog e burndown chart: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
 * Test cases: https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing
 * Apiary: https://noteapp2.docs.apiary.io/
-* WPS: https://www.noteapp-is2.tk
+* VPS: https://www.noteapp-is2.tk
 ## Generale
 ### Organizzazione repository
 Il progetto è stato diviso in 2 repository:
@@ -53,7 +53,19 @@ Legenda delle stime:
 * 3 = meno di 2 giorni
 * 5 = qualche giorno
 ### Sprint review
-
+E' stato deciso di 
 ### Product backlog refinement
-
+A causa di stime incorrette non sono state completate totalmente le user story di "Condivisione (visualizzazione)" ed "Esportazione". Di conseguenza, esse vengono spostate allo sprint successivo.
 ### Sprint retrospective
+Sono stati riscontrati problemi in:
+* Una mancanza di esperienza nella stima delle user story e dei task
+* Poca coordinazione tra l'implementazione di backend e frontend
+* Discreta organizzazione tra i membri del team
+Sono stati trovati utili:
+* La creazione di una VPS dove hostare l'applicazione per poter effettuare delle prove senza avere il codice in locale
+Le pratiche agile che sono state adottate sono:
+* Dayily meeting, dove ci si confrontava e si esprimevano opinioni riguardanti l'applicazione
+Le dinamiche di gruppo sono da migliorare, ma hanno comunque dato dei buoni risulti.
+Per il prossimo sprint si punterà a:
+* Avere una migliore organizzazione
+* Effettuare delle stime migliori
