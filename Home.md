@@ -45,6 +45,7 @@ Un item è considerato "done" quando il suo codice:
 In questo sprint vorremmo riuscire a sviluppare la base dell’applicazione e le funzionalità principali (e in caso qualcuna di aggiuntiva tra quelle più veloci), in modo tale da avere un primo prodotto base funzionante.
 ### Sprint planning
 [Sprint backlog e burndown chart](https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing)
+
 Legenda delle stime:
 * 0 = 1h o meno
 * 1 = 2h o meno
