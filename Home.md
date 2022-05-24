@@ -9,7 +9,8 @@ Vogliamo sviluppare un’applicazione per facilitare la gestione di note. Il tut
 ### Link
 * NoteApp - Frontend: https://github.com/S0n0i0/NoteApp-Frontend
 * Product backlog: https://docs.google.com/spreadsheets/d/1q2ASWvWuchAxowETyjV3uakxq1PAAJszVGgoj23Tx-0/edit?usp=sharing
-* Sprint backlog e burndown chart: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
+* Sprint 1 backlog e burndown chart: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
+* Sprint 2 backlog e burndown chart: https://docs.google.com/spreadsheets/d/1IBfB9Dn1CnZOZHjqrdOE3vn7_wvQCNoAmYJdzoXAVZQ/edit?usp=sharing
 * Test cases: https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing
 * Apiary: https://noteapp2.docs.apiary.io/
 * VPS: https://www.noteapp-is2.tk
@@ -43,15 +44,15 @@ Un item è considerato "done" quando il suo codice:
 ### Goal
 In questo sprint vorremmo riuscire a sviluppare la base dell’applicazione e le funzionalità principali (e in caso qualcuna di aggiuntiva tra quelle più veloci), in modo tale da avere un primo prodotto base funzionante.
 ### Sprint planning
-[Sprint backlog](https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing)
-### Test cases
-[Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
+[Sprint backlog e burndown chart](https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing)
 Legenda delle stime:
 * 0 = 1h o meno
 * 1 = 2h o meno
 * 2 = mezza giornata
 * 3 = meno di 2 giorni
 * 5 = qualche giorno
+### Test cases
+[Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
 ### Sprint review
 E' stato deciso di hostare una demo con le funzionalità completate su una VPS per renderle temporaneamente disponibili.
 ### Product backlog refinement
@@ -69,3 +70,30 @@ Le dinamiche di gruppo sono da migliorare, ma hanno comunque dato dei buoni risu
 Per il prossimo sprint si punterà a:
 * Avere una migliore organizzazione
 * Effettuare delle stime migliori
+## Sprint 2
+### Goal
+
+### Sprint planning
+[Sprint backlog e burndown chart](https://docs.google.com/spreadsheets/d/1IBfB9Dn1CnZOZHjqrdOE3vn7_wvQCNoAmYJdzoXAVZQ/edit?usp=sharing)
+Legenda delle stime:
+* 0 = 1h o meno
+* 1 = 2h o meno
+* 2 = mezza giornata
+* 3 = meno di 2 giorni
+* 5 = qualche giorno
+### Test cases
+[Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
+### Sprint review
+
+### Product backlog refinement
+
+### Sprint retrospective
+
+## Sezione finale
+### Diagramma infrastrutturale
+
+### CI/CD
+
+### Stack tecnologico
+
+### Conclusioni
