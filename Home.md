@@ -30,7 +30,8 @@ Sono ste pensati 4 tipi di branch:
 * Master: branch di produzione. Qui è contenuta la versione ufficiale dell'applicazione 
 * Develope: branch di sviluppo. In questo branch vengono caricate le feature finite, in modo tale da avere una versione dell'applicazione da poter testare
 * Release - v<number>: branch della release <number>. In questo branch vengono effettuate modifiche antecedenti alla release di una versione ufficiale dell'applicazione
-* Feature - <name>: branch della feature <name>. Branch di sviluppo di una feature
+* Feature-<name>: branch della feature <name>. Branch di sviluppo di una feature
+* Testing-<name>: branch per i test della feature <name>
 In ogni branch possono effettuare commit chiunque faccia parte dello sviluppo di quella parte.
 ### Product backlog
 [Product backlog link](https://docs.google.com/spreadsheets/d/1q2ASWvWuchAxowETyjV3uakxq1PAAJszVGgoj23Tx-0/edit?usp=sharing)
@@ -73,19 +74,23 @@ Per il prossimo sprint si punterà a:
 * Effettuare delle stime migliori
 ## Sprint 2
 ### Goal
-
+L'obiettivo di questo sprint è quello di creare le prime funzionalità aggiuntive, per poter dare all'utente un'esperienza ancora più completa nel prendere appunti.
 ### Sprint planning
 [Sprint backlog e burndown chart](https://docs.google.com/spreadsheets/d/1IBfB9Dn1CnZOZHjqrdOE3vn7_wvQCNoAmYJdzoXAVZQ/edit?usp=sharing)
 Legenda delle stime:
-* 0 = 1h o meno
+* 0,5 = 1h o meno
 * 1 = 2h o meno
 * 2 = mezza giornata
 * 3 = meno di 2 giorni
 * 5 = qualche giorno
+
+Gli aspetti più rilevanti di questo meeting sono stati:
+- Riconoscere di non aver previsto delle feature all'interno della user story "condivisione_visualizzazione" e quindi sono state riadattate le stime rispetto a quelle fatte nello sprint precedente
+- Creazione dell'apposito item nel backlog, riferito ai test del primo sprint
 ### Test cases
 [Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
 ### Sprint review
-
+Durante questo meeting è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che a cascata ha portato al non riuscire a finire alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo")
 ### Product backlog refinement
 
 ### Sprint retrospective
