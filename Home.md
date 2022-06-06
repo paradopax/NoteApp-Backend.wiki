@@ -85,6 +85,7 @@ Legenda delle stime:
 * 5 = qualche giorno
 
 Gli aspetti più rilevanti di questo meeting sono stati:
+- Aggiunta dell'item "Testing sprint 1" riferito alla creazione dei test relativi agli item dello sprint 1 (decisione presa in questo meeting a causa del fatto che il meeting Product backlog refinement era già stato effettuo quando è stata comunicato il bisogno di aggiungere quest'item)
 - Riconoscere di non aver previsto delle feature all'interno della user story "condivisione_visualizzazione" e quindi sono state riadattate le stime rispetto a quelle fatte nello sprint precedente
 - Creazione dell'apposito item nel backlog, riferito ai test del primo sprint
 ### Test cases
@@ -93,7 +94,9 @@ Gli aspetti più rilevanti di questo meeting sono stati:
 Grazie all'implementazione della CI/CD con le github action è stato automatizzato il processo di fruizione della demo sulla VPS.
 Questo processo automatizza anche la fruizione delle versioni stabili dell'applicazione.
 ### Product backlog refinement
-Una decisione degna di nota effettuata durante questo meeting è: la feature "condivisione_modifica" è ancora migliorabile, perchè è possibile aggiungere altre funzionalità utili, quindi sarebbe utile aggiungere un item riguardante il miglioramento di questa feature
+Le decisioni degne di nota effettuata durante questo meeting sono:
+* La feature "condivisione_modifica" è ancora migliorabile, perchè è possibile aggiungere altre funzionalità utili, quindi sarebbe utile aggiungere un item riguardante il miglioramento di questa feature
+* E' stato diviso l'item "Filtri" ed è stato creato il nuovo item "Tag", dato che è stato riconosciuto che bisogna implementare una base, riguardante i tag, che non è direttamente legata all'argomento dei filtri
 ### Sprint retrospective
 Rispetto allo sprint precedente c'è stata una migliore organizzazione del lavoro. Infatti, mediamente i membri del team sono riusciti a portare avanti il loro lavoro in sincronia con gli altri e quindi si sono verificate poche situazioni dove un membro del team doveva attendere che un altro finisse un suo task.
 Ciononostante, è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che a cascata ha portato al non riuscire a finire alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo").
