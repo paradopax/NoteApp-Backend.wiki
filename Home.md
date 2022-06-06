@@ -77,6 +77,7 @@ Per il prossimo sprint si punterà a:
 L'obiettivo di questo sprint è quello di creare le prime funzionalità aggiuntive, per poter dare all'utente un'esperienza ancora più completa nel prendere appunti.
 ### Sprint planning
 [Sprint backlog e burndown chart](https://docs.google.com/spreadsheets/d/1IBfB9Dn1CnZOZHjqrdOE3vn7_wvQCNoAmYJdzoXAVZQ/edit?usp=sharing)
+
 Legenda delle stime:
 * 0,5 = 1h o meno
 * 1 = 1-2h
@@ -88,7 +89,6 @@ Gli aspetti più rilevanti di questo meeting sono stati:
 - Riconoscere che utilizzare il numero 0 come valore di story point per indicare lavori di 1h o meno non faceva rendere bene conto della quantità di story point totale. Di conseguenza quel valore è stato cambiato a 0,5
 - Aggiunta dell'item "Testing sprint 1" riferito alla creazione dei test relativi agli item dello sprint 1 (decisione presa in questo meeting a causa del fatto che il meeting Product backlog refinement era già stato effettuo quando è stata comunicato il bisogno di aggiungere quest'item)
 - Riconoscere di non aver previsto delle feature all'interno della user story "condivisione_visualizzazione" e quindi sono state riadattate le stime rispetto a quelle fatte nello sprint precedente
-- Creazione dell'apposito item nel backlog, riferito ai test del primo sprint
 ### Test cases
 [Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
 ### Sprint review
@@ -100,9 +100,12 @@ Le decisioni degne di nota effettuata durante questo meeting sono:
 * E' stato diviso l'item "Filtri" ed è stato creato il nuovo item "Tag", dato che è stato riconosciuto che bisogna implementare una base, riguardante i tag, che non è direttamente legata all'argomento dei filtri
 ### Sprint retrospective
 Rispetto allo sprint precedente c'è stata una migliore organizzazione del lavoro. Infatti, mediamente i membri del team sono riusciti a portare avanti il loro lavoro in sincronia con gli altri e quindi si sono verificate poche situazioni dove un membro del team doveva attendere che un altro finisse un suo task.
+
 Ciononostante, è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che il team non è riuscito a recuperare.
-Inoltre sono stati riscontrati problemi di implementazione nella creazione dei test e nella feature modifica (quest'ultima perchè n'è stata sottovalutata la difficoltà) che hanno creato ulteriore ritardo durante i giorni intermedi di sprint.
+
+Inoltre sono stati riscontrati problemi di implementazione nella creazione dei test e nella feature "condivisione_modifica" (quest'ultima perchè n'è stata sottovalutata la difficoltà) che hanno creato ulteriore ritardo durante i giorni intermedi di sprint.
 Complessivamente la somma dei ritardi ha portato alla mancato completamento di alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo").
+
 Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzionalità e a migliorare quelle presenti, in modo tale da migliorare l'esperienza dell'utente. Quindi, come accennato prima, faranno parte del prossimo sprint i 3 item non completati nello sprint precedente ed eventualmente l'item riguardante le migliorie della feature condivisione_modifica.
 ## Sezione finale
 ### Diagramma infrastrutturale del deploy finale
@@ -113,9 +116,14 @@ Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzi
 
 ### Conclusioni
 Il progetto è arrivato ad un buon punto, nonostante non sia stato finito.
-Il problema principale del mancato completamento del progetto è stato il fatto che contemporaneamente tutti i membri del team dovevano seguire anche la loro attività di tirocinio. Infatti si è dovuto dedicare un tempo non indifferente a quell'attività, lasciando meno tempo del previsto al progetto stesso.
-In secondo luogo c'è stato un problema di organizzazione che con il progresso del progetto è stato migliorato e quasi completamente risolto.
-Ciononostante il team è riuscito ad impiegare le metodologie agili per poter sviluppare l'applicazione decisa per il progetto. Infatti:
-* E' stata rispettata la struttura organizzativa a sprint, anche se i tempi non sono stati gestiti al meglio
-* Sono stati effettuati e documentati tutti i meeting necessari
-* E' stato sfruttato il principio agile per poter adattare l'organizzazione dei task e degli item a seguito degli imprevisti riscontrati durante lo sviluppo del progetto
+
+Il problema principale del mancato completamento del progetto è stato il fatto che tutti i membri del team dovevano seguire contemporaneamente anche la loro attività di tirocinio. Infatti si è dovuto dedicare un tempo non indifferente ad essa, lasciando meno tempo del previsto al progetto stesso.
+
+In secondo luogo c'è stato un problema di organizzazione che, con il progresso del progetto, è migliorato e quasi completamente risolto.
+
+Ciononostante il team è riuscito a:
+* Sfruttare al meglio parte delle tecnologie viste a lezione (CI/CD, jwt, ...), integrandole con altre presenti in contesti aziendali (VPS, nginx, AWS, ...), per poter sperimentare ulteriori approcci
+* Impiegare le metodologie agili per poter sviluppare l'applicazione decisa per il progetto. Infatti:
+> * E' stata rispettata la struttura organizzativa a sprint, anche se i tempi non sono stati gestiti al meglio
+> * Sono stati effettuati e documentati tutti i meeting necessari
+> * E' stato sfruttato il principio agile per poter adattare l'organizzazione dei task e degli item a seguito degli imprevisti riscontrati durante lo sviluppo del progetto
