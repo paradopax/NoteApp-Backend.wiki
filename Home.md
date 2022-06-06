@@ -96,12 +96,20 @@ Questo processo automatizza anche la fruizione delle versioni stabili dell'appli
 Una decisione degna di nota effettuata durante questo meeting è: la feature "condivisione_modifica" è ancora migliorabile, perchè è possibile aggiungere altre funzionalità utili, quindi sarebbe utile aggiungere un item riguardante il miglioramento di questa feature
 ### Sprint retrospective
 Rispetto allo sprint precedente c'è stata una migliore organizzazione del lavoro. Infatti, mediamente i membri del team sono riusciti a portare avanti il loro lavoro in sincronia con gli altri e quindi si sono verificate poche situazioni dove un membro del team doveva attendere che un altro finisse un suo task.
-Ciononostante, è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che a cascata ha portato al non riuscire a finire alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo")
+Ciononostante, è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che a cascata ha portato al non riuscire a finire alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo").
+Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzionalità e a migliorare quelle presenti, in modo tale da migliorare l'esperienza dell'utente. Quindi, come accennato prima, faranno parte del prossimo sprint i 3 item non completati nello sprint precedente ed eventualmente l'item riguardante le migliorie della feature condivisione_modifica.
 ## Sezione finale
-### Diagramma infrastrutturale
+### Diagramma infrastrutturale del deploy finale
 
 ### CI/CD
 
 ### Stack tecnologico
 
 ### Conclusioni
+Il progetto è arrivato ad un buon punto, nonostante non sia stato finito.
+Il problema principale del mancato completamento del progetto è stato il fatto che contemporaneamente tutti i membri del team dovevano seguire anche la loro attività di tirocinio. Infatti si è dovuto dedicare un tempo non indifferente a quell'attività, lasciando meno tempo del previsto al progetto stesso.
+In secondo luogo c'è stato un problema di organizzazione che con il progresso del progetto è stato migliorato e quasi completamente risolto.
+Ciononostante il team è riuscito ad impiegare le metodologie agili per poter sviluppare l'applicazione decisa per il progetto. Infatti:
+* E' stata rispettata la struttura organizzativa a sprint, anche se i tempi non sono stati gestiti al meglio
+* Sono stati effettuati e documentati tutti i meeting necessari
+* E' stato sfruttato il principio agile per poter adattare l'organizzazione dei task e degli item a seguito degli imprevisti riscontrati durante lo sviluppo del progetto
