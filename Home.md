@@ -90,11 +90,13 @@ Gli aspetti più rilevanti di questo meeting sono stati:
 ### Test cases
 [Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
 ### Sprint review
-Durante questo meeting è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che a cascata ha portato al non riuscire a finire alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo")
+Grazie all'implementazione della CI/CD con le github action è stato automatizzato il processo di fruizione della demo sulla VPS.
+Questo processo automatizza anche la fruizione delle versioni stabili dell'applicazione.
 ### Product backlog refinement
-
+Una decisione degna di nota effettuata durante questo meeting è: la feature "condivisione_modifica" è ancora migliorabile, perchè è possibile aggiungere altre funzionalità utili, quindi sarebbe utile aggiungere un item riguardante il miglioramento di questa feature
 ### Sprint retrospective
-
+Rispetto allo sprint precedente c'è stata una migliore organizzazione del lavoro. Infatti, mediamente i membri del team sono riusciti a portare avanti il loro lavoro in sincronia con gli altri e quindi si sono verificate poche situazioni dove un membro del team doveva attendere che un altro finisse un suo task.
+Ciononostante, è stato fatto notare che, soprattutto a causa di impegni derivanti dal tirocinio, ogni membro del team ha avuto meno tempo del previsto da poter dedicare allo sprint. Infatti si è potuto notare dal burndown chart che c'è stato un grande ritardo iniziale che a cascata ha portato al non riuscire a finire alcuni item previsti nello sprint ("Allegati", "Temi" e "ricerca nel testo")
 ## Sezione finale
 ### Diagramma infrastrutturale
 
