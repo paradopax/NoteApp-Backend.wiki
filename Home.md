@@ -128,3 +128,4 @@ Ciononostante il team è riuscito a:
 > * E' stata rispettata la struttura organizzativa a sprint, anche se i tempi non sono stati gestiti al meglio
 > * Sono stati effettuati e documentati tutti i meeting necessari
 > * E' stato sfruttato il principio agile per poter adattare l'organizzazione dei task e degli item a seguito degli imprevisti riscontrati durante lo sviluppo del progetto
+# ELOGIO FINALE
