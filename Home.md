@@ -104,7 +104,7 @@ Questo processo automatizza anche la fruizione delle versioni stabili dell'appli
 Le decisioni degne di nota effettuata durante questo meeting sono:
 * La feature "condivisione_modifica" è ancora migliorabile, perchè è possibile aggiungere altre funzionalità utili, quindi sarebbe utile aggiungere un item riguardante il miglioramento di questa feature
 * E' stato diviso l'item "Filtri" ed è stato creato il nuovo item "Tag", dato che è stato riconosciuto che bisogna implementare una base, riguardante i tag, che non è direttamente legata all'argomento dei filtri
-# Server produzione-develop e db applicazione-test
+* Al momento è presente solamente un server dedicato al branch di sviluppo dell'applicazione, dato che l'applicazione non avrebbe ancora tutte le funzionalità necessarie per una versione stabile, quindi è stato aggiunto un item dove si andrà a creare un server di produzione
 ### Sprint retrospective
 Rispetto allo sprint precedente c'è stata una migliore organizzazione del lavoro. Infatti, mediamente i membri del team sono riusciti a portare avanti il loro lavoro in sincronia con gli altri e quindi si sono verificate poche situazioni dove un membro del team doveva attendere che un altro finisse un suo task.
 
@@ -244,7 +244,7 @@ server {
 
 #### MongoDB Atlas
 
-MongoDB Atlas è un SaaS che offre la creazione di un DB online.
+MongoDB Atlas è un SaaS che offre la possibilità di creare un DB online, con le stesse modalità spiegate per AWS.
 
 ### CI/CD
 
@@ -320,16 +320,16 @@ Per lo sviluppo dell'applicazione è stato utilizzato lo stack tecnologico MEVN.
 Per il versioning dell'applicazione è stato utilizzato invece Git + Github.
 
 Per il deploy invece sono stati utilizzati:
-- **AWS** per l'hosting
-- **Github Action** per la CI/CD
-- **nginx** come webserver
-- **MongoDB Atlas** come database
+* **AWS** per l'hosting
+* **Github Action** per la CI/CD
+* **nginx** come webserver
+* **MongoDB Atlas** come database
 
 Inoltre, sono state utilizzate altre tecnologie tra cui:
-- **JWT**: Json Web Token
-- **Quill Editor**: un editor WYSIWYG
-- **Tailwind CSS**: framework css
-- **Websocket**: canale di comunicazione biderezionale
+* **JWT**: Json Web Token
+* **Quill Editor**: un editor WYSIWYG
+* **Tailwind CSS**: framework css
+* **Websocket**: canale di comunicazione biderezionale
 
 ### Conclusioni
 Il progetto è arrivato ad un buon punto, nonostante non sia stato finito.
@@ -344,4 +344,5 @@ Ciononostante il team è riuscito a:
 > * E' stata rispettata la struttura organizzativa a sprint, anche se i tempi non sono stati gestiti al meglio
 > * Sono stati effettuati e documentati tutti i meeting necessari
 > * E' stato sfruttato il principio agile per poter adattare l'organizzazione dei task e degli item a seguito degli imprevisti riscontrati durante lo sviluppo del progetto
-# ELOGIO FINALE
+
+Una considerazione finale: All'inizio era presente solo l'idea di sviluppare un'applicazione per prendere le note. Però, durante la stesura degli use cases che l'avrebbero caratterizzata, si è cercato di progettare un prodotto che fornisse un'esperienza utente (e multiutente, date le feature di condivisione) completa e forse fin troppo vicina ad un prodotto da pubblicare sul mercato. Tuttavia questo ha portato a sottovalutare la grandezza e la complessità dell'applicazione che si sarebbe andata a progettare e sviluppare. Di conseguenza è stato necessario rinunciare a feature pensate all'inizio del progetto (ricerca nel testo, crittografia end-to-end, ...) per riuscire ad ottenere un'applicazione funzionante, ma che comunque rispettasse gli standard prestabiliti.
