@@ -3,7 +3,7 @@
 ### Membri del team
 * Simone Compri - 209099 - https://github.com/S0n0i0
 * Francesco Magalini - 209329 - https://github.com/FrancescoMagalini1
-* Andrea Dipace - 209913 - https://github.com/FrancescoMagalini1
+* Andrea Dipace - 209913 - https://github.com/paradopax
 ### Idea del progetto
 Vogliamo sviluppare un’applicazione per facilitare la gestione di note. Il tutto con funzionalità aggiuntive relative alla condivisione di tali note e al miglioramento dell’esperienza di editing.
 ### Link
