@@ -11,7 +11,8 @@ Vogliamo sviluppare un’applicazione per facilitare la gestione di note. Il tut
 * Product backlog: https://docs.google.com/spreadsheets/d/1q2ASWvWuchAxowETyjV3uakxq1PAAJszVGgoj23Tx-0/edit?usp=sharing
 * Sprint 1 backlog e burndown chart: https://docs.google.com/spreadsheets/d/1ErvaLxww_oOnkgc2zZuGiDHGZAflQbpe2k7FHw4ucgw/edit?usp=sharing
 * Sprint 2 backlog e burndown chart: https://docs.google.com/spreadsheets/d/1IBfB9Dn1CnZOZHjqrdOE3vn7_wvQCNoAmYJdzoXAVZQ/edit?usp=sharing
-* Test cases: https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing
+* Sprint 1 test cases: https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing
+* Sprint 2 test cases: https://docs.google.com/spreadsheets/d/1qjsGf1PX_Jsplfi0Ug7DAxBSbGieFVsf4zzdOtz7cZI/edit?usp=sharing
 * Apiary: https://noteapp2.docs.apiary.io/
 * VPS: https://www.noteapp-is2.tk
 ## Generale
@@ -90,10 +91,12 @@ Gli aspetti più rilevanti di questo meeting sono stati:
 - Aggiunta dell'item "Testing sprint 1" riferito alla creazione dei test relativi agli item dello sprint 1 (decisione presa in questo meeting a causa del fatto che il meeting Product backlog refinement era già stato effettuo quando è stata comunicato il bisogno di aggiungere quest'item)
 - Riconoscere di non aver previsto delle feature all'interno della user story "condivisione_visualizzazione" e quindi sono state riadattate le stime rispetto a quelle fatte nello sprint precedente
 ### Test cases
-[Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
+[Test cases](https://docs.google.com/spreadsheets/d/1qjsGf1PX_Jsplfi0Ug7DAxBSbGieFVsf4zzdOtz7cZI/edit?usp=sharing)
 
 Note:
-
+* Dato che i materiali relativi allo sprint 1 non potevano essere modificati:
+> * Il documento dei test cases dello sprint 1 è stato duplicato e gli sono stati aggiunti i test cases aggiuntivi e i risultati ottenuti da tutti i test
+> * I test dichiarati nello sprint 1 non coincidono perfettamente con i test creati durante lo sprint 2. Questo anche a causa del fatto che durante lo sprint 1 non si conoscevano ancora bene le modalità di implementazione che sarebbero state adottate durante lo sviluppo dei test
 ### Sprint review
 Grazie all'implementazione della CI/CD con le github action è stato automatizzato il processo di fruizione della demo sulla VPS.
 Questo processo automatizza anche la fruizione delle versioni stabili dell'applicazione.
