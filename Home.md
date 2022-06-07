@@ -91,6 +91,9 @@ Gli aspetti più rilevanti di questo meeting sono stati:
 - Riconoscere di non aver previsto delle feature all'interno della user story "condivisione_visualizzazione" e quindi sono state riadattate le stime rispetto a quelle fatte nello sprint precedente
 ### Test cases
 [Test cases](https://docs.google.com/spreadsheets/d/1ju1abyn8Ady6mriNFn0iGPAqUCTAPLzgQIui2MGENEI/edit?usp=sharing)
+
+Note:
+
 ### Sprint review
 Grazie all'implementazione della CI/CD con le github action è stato automatizzato il processo di fruizione della demo sulla VPS.
 Questo processo automatizza anche la fruizione delle versioni stabili dell'applicazione.
