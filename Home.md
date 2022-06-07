@@ -30,7 +30,7 @@ Il progetto è stato diviso in 2 repository:
 Sono ste pensati 4 tipi di branch:
 * Master: branch di produzione. Qui è contenuta la versione ufficiale dell'applicazione 
 * Develope: branch di sviluppo. In questo branch vengono caricate le feature finite, in modo tale da avere una versione dell'applicazione da poter testare
-* Release - v<number>: branch della release <number>. In questo branch vengono effettuate modifiche antecedenti alla release di una versione ufficiale dell'applicazione
+* Release - <number>: branch della release <number>. In questo branch vengono effettuate modifiche antecedenti alla release di una versione ufficiale dell'applicazione
 * Feature-<name>: branch della feature <name>. Branch di sviluppo di una feature
 * Testing-<name>: branch per i test della feature <name>
 In ogni branch possono effettuare commit chiunque faccia parte dello sviluppo di quella parte.
