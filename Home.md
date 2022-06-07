@@ -95,7 +95,7 @@ Gli aspetti più rilevanti di questo meeting sono stati:
 
 Note:
 * Dato che i materiali relativi allo sprint 1 non potevano essere modificati:
-> * Il documento dei test cases dello sprint 1 è stato duplicato e gli sono stati aggiunti i test cases aggiuntivi e i risultati ottenuti da tutti i test
+> * Il documento dei test cases dello sprint 1 è stato duplicato e gli sono stati aggiunti ulteriori test cases (feature condivisione (modifica)) e i risultati ottenuti da tutti i test
 > * I test dichiarati nello sprint 1 non coincidono perfettamente con i test creati durante lo sprint 2. Questo anche a causa del fatto che durante lo sprint 1 non si conoscevano ancora bene le modalità di implementazione che sarebbero state adottate durante lo sviluppo dei test
 ### Sprint review
 Grazie all'implementazione della CI/CD con le github action è stato automatizzato il processo di fruizione della demo sulla VPS.
@@ -115,11 +115,8 @@ Complessivamente la somma dei ritardi ha portato alla mancato completamento di a
 
 Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzionalità e a migliorare quelle presenti, in modo tale da migliorare l'esperienza dell'utente. Quindi, come accennato prima, faranno parte del prossimo sprint i 3 item non completati nello sprint precedente ed eventualmente l'item riguardante le migliorie della feature condivisione_modifica.
 ## Sezione finale
-
 ### Diagramma infrastrutturale del deploy finale
-
-![alt text](di.png "Diagramma Infrastrutturale")
-
+![Diagramma infrastrutturale](di.png "Diagramma Infrastrutturale")
 #### Deploy
 
 Per il deploy dell'applicazione abbiamo deciso di usare una VPS (Virtual Private Server) ovvero una macchina virtuale hostata dal servizio AWS (Amazon Web Service) che è un SaaS (Software-as-a-Service).
