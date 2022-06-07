@@ -116,7 +116,7 @@ Complessivamente la somma dei ritardi ha portato alla mancato completamento di a
 Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzionalità e a migliorare quelle presenti, in modo tale da migliorare l'esperienza dell'utente. Quindi, come accennato prima, faranno parte del prossimo sprint i 3 item non completati nello sprint precedente ed eventualmente l'item riguardante le migliorie della feature condivisione_modifica.
 ## Sezione finale
 ### Diagramma infrastrutturale del deploy finale
-![Diagramma infrastrutturale](https://ibb.co/JdwTvZY)
+![Diagramma infrastrutturale](https://i.ibb.co/5jnfJfq/di.png)
 #### Deploy
 Per il deploy dell'applicazione abbiamo deciso di utilizzare una VPS (Virtual Private Server), ovvero una macchina virtuale hostata dal servizio AWS (Amazon Web Service), SaaS (Software-as-a-Service) offerto da Amazon.
 #### Systemd service
@@ -171,7 +171,7 @@ Più precisamente è stato optato per il servizio AWS Lightsail poiché:
 * Permette di avere un server già operativo in 10 min
 * Offre molte funzionalità già integrate (firewall, indirizzo IP statico, ...)
 
-![Istanza container](https://ibb.co/gPc205G)
+![Istanza container](https://i.ibb.co/k9P7LRp/container.png)
 
 Configurazione del firewall:
 
@@ -244,7 +244,7 @@ server {
 
 #### MongoDB Atlas
 
-MongoDB Atlas è un SaaS che permette la creazione di un DB online.
+MongoDB Atlas è un SaaS che offre la creazione di un DB online.
 
 ### CI/CD
 
@@ -252,7 +252,7 @@ Per CI/CD è stato deciso di utilizzare le Github Action, creando un unico workd
 1. **test**: job che crea un'istanza per eseguire i test sull'applicazione
 2. **deploy**: job che, attraverso ssh, esegue delle operazioni sul server che permettono di scaricare l'ultima versione (git pull origin develop) e riavvia il service sopracitato per far ripartire l'app con le opportuna modifiche
 
-![CI/CD](https://ibb.co/7zDY9nm)
+![CI/CD](https://i.ibb.co/RSKv53w/cicd.png)
 
 In questo modo, in caso dovessero fallire i test, il deploy non verrebbe effettuato.
 
@@ -316,6 +316,20 @@ Per lo sviluppo dell'applicazione è stato utilizzato lo stack tecnologico MEVN.
 * **E**, Express.js: framework per applicazioni web node.js flessibile e leggero che fornisce una serie di funzioni avanzate per le applicazioni web e per dispositivi mobili
 * **V**, VueJS: framework front-end che permette di raggiungere la massima velocità sulla maggior parte delle piattaforme web attuali, ma soprattutto permette il controllo diretto della scalabilità e consente di creare un'interfaccia utente interattiva
 * **N**, Node.JS: ambiente di runtime JavaScript che consente di implementare il back-end e realizzare applicazioni di rete scalabili
+
+Per il versioning dell'applicazione è stato utilizzato invece Git + Github.
+
+Per il deploy invece sono stati utilizzati:
+- **AWS** per l'hosting
+- **Github Action** per la CI/CD
+- **nginx** come webserver
+- **MongoDB Atlas** come database
+
+Inoltre, sono state utilizzate altre tecnologie tra cui:
+- **JWT**: Json Web Token
+- **Quill Editor**: un editor WYSIWYG
+- **Tailwind CSS**: framework css
+- **Websocket**: canale di comunicazione biderezionale
 
 ### Conclusioni
 Il progetto è arrivato ad un buon punto, nonostante non sia stato finito.
