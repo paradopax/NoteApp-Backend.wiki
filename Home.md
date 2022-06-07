@@ -116,20 +116,17 @@ Complessivamente la somma dei ritardi ha portato alla mancato completamento di a
 Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzionalità e a migliorare quelle presenti, in modo tale da migliorare l'esperienza dell'utente. Quindi, come accennato prima, faranno parte del prossimo sprint i 3 item non completati nello sprint precedente ed eventualmente l'item riguardante le migliorie della feature condivisione_modifica.
 ## Sezione finale
 ### Diagramma infrastrutturale del deploy finale
-![Diagramma infrastrutturale](di.png "Diagramma Infrastrutturale")
+![Diagramma infrastrutturale](https://ibb.co/JdwTvZY)
 #### Deploy
-
-Per il deploy dell'applicazione abbiamo deciso di usare una VPS (Virtual Private Server) ovvero una macchina virtuale hostata dal servizio AWS (Amazon Web Service) che è un SaaS (Software-as-a-Service).
-
-### Systemd service
-
-[systemd](https://it.wikipedia.org/wiki/Systemd) è una suite di deamons, librerie e utilità di amministrazione progettate con lo scopo di centralizzare la gestione e la configurazione dei sistemi operativi Unix-like.
+Per il deploy dell'applicazione abbiamo deciso di utilizzare una VPS (Virtual Private Server), ovvero una macchina virtuale hostata dal servizio AWS (Amazon Web Service), SaaS (Software-as-a-Service) offerto da Amazon.
+#### Systemd service
 
 Per fare in modo che l'applicazione sia sempre eseguita (anche dopo il riavvio del server) abbiamo deciso di creare un service con systemd.
 
+[`systemd`](https://it.wikipedia.org/wiki/Systemd) è una suite di deamons, librerie e utilità di amministrazione progettate con lo scopo di centralizzare la gestione e la configurazione dei sistemi operativi Unix-like.
+
 Service che avvia l'applicazione:
 
-**Location**: /etc/systemd/system/noteappbackend.service
 ```
 [Unit]
 Description=Backend NoteApp
@@ -144,34 +141,37 @@ Restart=always
 WantedBy=multi-user.target
 ```
 
-Per fare in modo che il servizio venga avviato:
+**Location**: /etc/systemd/system/noteappbackend.service
+
+Comandi utili:
+* Avvio del service:
 ```
 sudo systemctl start noteappbackend.service
 ```
-
-Per stoppare il servizio:
+* Arresto del service:
 ```
 sudo systemctl stop noteappbackend.service
 ```
-
-Per avere informazioni sullo stato del servizio:
+* Informazioni sullo stato del service:
 ```
 sudo systemctl status noteappbackend.service
 ```
-
-Per fare in modo che il servizio parta anche dopo il reboot:
+* Avvio del service anche dopo il reboot:
 ```
 sudo systemctl enable noteappbackend.service
 ```
 
-### AWS
+#### AWS
 
-Il SaaS AWS permette la creazione di macchine virtuali da usare come server online: questo svincola totalmente chi ne usufruisce dalla gestione hardware e crea un'instanza di un SO online.
-Precisamente noi abbiamo optato per il servizio AWS Lightsail poiché ci è sembrato quello più economico e scalabile e che in meno di 10 minuti permette di avere un server già operativo.
+Il SaaS AWS permette la creazione di macchine virtuali da poter utilizzare come server online: questo svincola totalmente chi ne usufruisce dalla gestione hardware e crea un'istanza di un SO online.
 
-![alt text](container.png "Diagramma Infrastrutturale")
+Più precisamente è stato optato per il servizio AWS Lightsail poiché:
+* Ha un buon rapporto funzionalità/quantità-prezzo
+* É Molto scalabile
+* Permette di avere un server già operativo in 10 min
+* Offre molte funzionalità già integrate (firewall, indirizzo IP statico, ...)
 
-Inoltre il servizio Lightsail fornisce delle funzionalità firewall e ottenimento indirizzo statico.
+![Istanza container](https://ibb.co/gPc205G)
 
 Configurazione del firewall:
 
@@ -181,11 +181,11 @@ Configurazione del firewall:
 | HTTP          | TCP           | 80    |
 | HTTPS         | TCP           | 443   |
 
-### Freenom
+#### Freenom
 
-[Freenom](https://www.freenom.com/en/index.html?lang=en) è un servizio che offre che opera nel settore della fornitura di servizi di registrazione di domini e di risoluzione dei DNS.
-Abbiamo deciso di usarlo poiché fornisce dei DNS gratuiti.
-In questo modo siamo riusciti a prendere [noteapp-is2.tk](https://www.noteapp-is2.tk)
+[Freenom](https://www.freenom.com/en/index.html?lang=en) è un servizio che opera nel settore della fornitura di servizi di registrazione di domini e di risoluzione dei DNS.
+
+É stato deciso di utilizzarlo poiché fornisce dei DNS gratuiti. In questo modo siamo riusciti a prendere [noteapp-is2.tk](https://www.noteapp-is2.tk)
 
 Configurazione DNS per il dominio:
 
@@ -195,15 +195,15 @@ Configurazione DNS per il dominio:
 | api | A | 300 | 18.156.105.29 |
 | www | A | 300 | 18.156.105.29 |
 
-### Nginx
+#### Nginx
 
-[Nginx](https://nginx.org/en/) è un web server leggero e ad alte prestazioni che può essere anche utilizzato come reverse proxy (in caso di Node), load balancer (per distribuire il carico di elaborazione su più repliche) e persino come proxy di posta elettronica.
+[Nginx](https://nginx.org/en/) è un web server leggero e ad alte prestazioni che può essere anche utilizzato come reverse proxy, load balancer (per distribuire il carico di elaborazione su più repliche) e persino come proxy di posta elettronica.
 
-Per far si che nginx gestisca più di un sito web su una singola macchina bisogna creare una Server Blocks (Virual Host con la terminologia di Apache) per ogni sito da gestire.
+Per far sì che nginx gestisca più di un sito web su una singola macchina bisogna creare una Server Blocks (Virual Host con la terminologia di Apache) per ogni sito da gestire.
 
-Dato che noi abbiamo sia un sito per il frontend ([www.noteapp-is2.tk](www.noteapp-is2.tk) o [noteapp.is2.tk](https://noteapp.is2.tk)) e uno per il backend ([api.noteapp-is2.tk](https://api.noteapp-is2.tk)) dobbiamo creare due Server Blocks:
+Dato che sono presenti sia un dominio per il frontend ([www.noteapp-is2.tk](www.noteapp-is2.tk) o [noteapp.is2.tk](https://noteapp.is2.tk)) e uno per il backend ([api.noteapp-is2.tk](https://api.noteapp-is2.tk)) è necessario creare due Server Blocks:
 
-1. **Frontend**: in questo caso dobbiamo semplicemente servire contenuti statici, quindi basta specificare la cartella dove andare a cercarli.
+1. **Frontend**: in questo caso bisogna semplicemente servire contenuti statici, quindi basta specificare la cartella dove andare a cercarli.
 ```
 server {
 
@@ -220,7 +220,7 @@ server {
 }
 ```
 
-2. **Backend**: qui invece, poiché NodeJS accetta richieste su una determinata porta, dobbiamo fare in modo che nginx agisca da reverse proxy (un po' come TOR) per fare in modo che lui faccia da tunnel bidirezionale tra le richieste in entrata e le mandi al server Express. 
+2. **Backend**: qui invece, poiché NodeJS accetta richieste su una determinata porta, bisogna fare in modo che nginx agisca da reverse proxy (similarmente a TOR) per fare in modo che funga da tunnel bidirezionale tra le richieste in entrata e le inoltri al server Express. 
 ```
 server {
     server_name api.noteapp-is2.tk;
@@ -242,20 +242,21 @@ server {
 }
 ```
 
-### MongoDB Atlas
+#### MongoDB Atlas
 
 MongoDB Atlas è un SaaS che permette la creazione di un DB online.
 
-## CI/CD
+### CI/CD
 
-Per la CI/CD abbiamo deciso di utilizzare le Github Action, creando un unico workdflow contenente una pipeline composta da due jobs sequenziali:
-1. **test**: questo job crea un'istanza per eseguire i test sull'applicazione;
-2. **deploy**; questo job invece, attraverso ssh, esegue delle operazioni sul server che permettono di scaricare l'ultima versione (git pull origin develop) e riavvia il service sopracitato per far ripartire l'app con le opportuna modifiche.
+Per CI/CD è stato deciso di utilizzare le Github Action, creando un unico workdflow contenente una pipeline composta da due jobs sequenziali:
+1. **test**: job che crea un'istanza per eseguire i test sull'applicazione
+2. **deploy**: job che, attraverso ssh, esegue delle operazioni sul server che permettono di scaricare l'ultima versione (git pull origin develop) e riavvia il service sopracitato per far ripartire l'app con le opportuna modifiche
 
-![alt text](cicd.png "Ci/CD")
+![CI/CD](https://ibb.co/7zDY9nm)
 
 In questo modo, in caso dovessero fallire i test, il deploy non verrebbe effettuato.
-Questa action viene azionata appena avviene una push sul branch "develop".
+
+L'action in questione viene azionata appena avviene una push sul branch "develop".
 
 ```
 name: Node.js CI/CD
@@ -307,20 +308,14 @@ jobs:
           
 ```
 
-## Stack tecnologico
+### Stack tecnologico
 
 
-Come stack tecnologico abbiamo usato il 
- MEVN che contiene componenti software che vengono utilizzati per progettare lo sviluppo sia front-end che back-end per migliorare la funzionalità del sito Web o dell’applicazione.
-
-
-- **M**, MongoDB: un database non relazionale utilizzato per archiviare i dati come documenti JSON (JavaScript Object Notation). È molto più espressivo ed efficace del modello tradizionale a righe e colonne, con un linguaggio di query avanzato ed espressivo che consente di filtrare e ordinare i dati in base a qualsiasi campo.
-
-- **E**, Express.js: framework per applicazioni web node.js, flessibile e leggero che fornisce una serie di funzioni avanzate per le applicazioni web e per dispositivi mobili
-
-- **V**, VueJS: framework front-end che ti permette di raggiungere la massima velocità sulle attuali piattaforme web, ma soprattutto che ti permette il controllo diretto della scalabilità e che consente alla tua interfaccia utente di essere interattiva.
-
-- **N**, Node.JS: ambiente di runtime JavaScript che consente di implementare il back-end dell’app in JavaScript realizzando applicazioni di rete scalabili
+Per lo sviluppo dell'applicazione è stato utilizzato lo stack tecnologico MEVN. Esso contiene componenti software che vengono utilizzati per progettare sia lo sviluppo front-end che back-end e per migliorare la funzionalità dell’applicazione.
+* **M**, MongoDB: database non relazionale utilizzato per archiviare i dati come documenti JSON (JavaScript Object Notation). Si basa su un modello molto espressivo ed efficace rispetto a quello relazionale, con un linguaggio di query avanzato ed espressivo che consente di filtrare e ordinare i dati in base a qualsiasi campo
+* **E**, Express.js: framework per applicazioni web node.js flessibile e leggero che fornisce una serie di funzioni avanzate per le applicazioni web e per dispositivi mobili
+* **V**, VueJS: framework front-end che permette di raggiungere la massima velocità sulla maggior parte delle piattaforme web attuali, ma soprattutto permette il controllo diretto della scalabilità e consente di creare un'interfaccia utente interattiva
+* **N**, Node.JS: ambiente di runtime JavaScript che consente di implementare il back-end e realizzare applicazioni di rete scalabili
 
 ### Conclusioni
 Il progetto è arrivato ad un buon punto, nonostante non sia stato finito.
