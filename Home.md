@@ -116,11 +116,11 @@ Complessivamente la somma dei ritardi ha portato alla mancato completamento di a
 Durante il prossimo sprint (ipotetico), si dovrà continuare ad aggiungere funzionalità e a migliorare quelle presenti, in modo tale da migliorare l'esperienza dell'utente. Quindi, come accennato prima, faranno parte del prossimo sprint i 3 item non completati nello sprint precedente ed eventualmente l'item riguardante le migliorie della feature condivisione_modifica.
 ## Sezione finale
 
-## Diagramma infrastrutturale del deploy finale
+### Diagramma infrastrutturale del deploy finale
 
 ![alt text](di.png "Diagramma Infrastrutturale")
 
-### Deploy
+#### Deploy
 
 Per il deploy dell'applicazione abbiamo deciso di usare una VPS (Virtual Private Server) ovvero una macchina virtuale hostata dal servizio AWS (Amazon Web Service) che è un SaaS (Software-as-a-Service).
 
